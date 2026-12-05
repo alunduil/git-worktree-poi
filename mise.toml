@@ -9,4 +9,4 @@ lockfile_platforms = ["linux-x64"]
 # Run `mise lock` after bumping a version; `locked = true` refuses any version
 # missing from `mise.lock`.
 cargo-deny = "0.22.2"
-prek = "0.5.12"
+prek = "0.6.0"
